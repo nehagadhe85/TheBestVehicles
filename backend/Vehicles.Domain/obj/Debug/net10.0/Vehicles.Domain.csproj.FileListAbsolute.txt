@@ -1,0 +1,11 @@
+D:\Projects\TheBestVehicles\backend\Vehicles.Domain\bin\Debug\net10.0\Vehicles.Domain.deps.json
+D:\Projects\TheBestVehicles\backend\Vehicles.Domain\bin\Debug\net10.0\Vehicles.Domain.dll
+D:\Projects\TheBestVehicles\backend\Vehicles.Domain\bin\Debug\net10.0\Vehicles.Domain.pdb
+D:\Projects\TheBestVehicles\backend\Vehicles.Domain\obj\Debug\net10.0\Vehicles.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\TheBestVehicles\backend\Vehicles.Domain\obj\Debug\net10.0\Vehicles.Domain.AssemblyInfoInputs.cache
+D:\Projects\TheBestVehicles\backend\Vehicles.Domain\obj\Debug\net10.0\Vehicles.Domain.AssemblyInfo.cs
+D:\Projects\TheBestVehicles\backend\Vehicles.Domain\obj\Debug\net10.0\Vehicles.Domain.csproj.CoreCompileInputs.cache
+D:\Projects\TheBestVehicles\backend\Vehicles.Domain\obj\Debug\net10.0\Vehicles.Domain.dll
+D:\Projects\TheBestVehicles\backend\Vehicles.Domain\obj\Debug\net10.0\refint\Vehicles.Domain.dll
+D:\Projects\TheBestVehicles\backend\Vehicles.Domain\obj\Debug\net10.0\Vehicles.Domain.pdb
+D:\Projects\TheBestVehicles\backend\Vehicles.Domain\obj\Debug\net10.0\ref\Vehicles.Domain.dll

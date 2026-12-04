@@ -1,0 +1,15 @@
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\bin\Debug\net10.0\Vehicles.Application.deps.json
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\bin\Debug\net10.0\Vehicles.Application.dll
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\bin\Debug\net10.0\Vehicles.Application.pdb
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\bin\Debug\net10.0\Vehicles.Domain.dll
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\bin\Debug\net10.0\Vehicles.Domain.pdb
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\obj\Debug\net10.0\Vehicles.Application.csproj.AssemblyReference.cache
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\obj\Debug\net10.0\Vehicles.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\obj\Debug\net10.0\Vehicles.Application.AssemblyInfoInputs.cache
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\obj\Debug\net10.0\Vehicles.Application.AssemblyInfo.cs
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\obj\Debug\net10.0\Vehicles.Application.csproj.CoreCompileInputs.cache
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\obj\Debug\net10.0\Vehicles.E52D7593.Up2Date
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\obj\Debug\net10.0\Vehicles.Application.dll
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\obj\Debug\net10.0\refint\Vehicles.Application.dll
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\obj\Debug\net10.0\Vehicles.Application.pdb
+D:\Projects\TheBestVehicles\backend\Vehicles.Application\obj\Debug\net10.0\ref\Vehicles.Application.dll
